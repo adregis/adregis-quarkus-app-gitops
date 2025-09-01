@@ -1,0 +1,22 @@
+app:
+  name: adregis-quarkus-app
+  namespace: adregis-quarkus-app-dev
+  cluster: .apps.cluster-ntdhs.ntdhs.sandbox1224.opentlc.com
+
+git:
+  branch: master
+  repo: https://gitlab-gitlab.apps.cluster-ntdhs.ntdhs.sandbox1224.opentlc.com/development/adregis-quarkus-app.git
+  org: development
+  name: adregis-quarkus-app
+  host: gitlab-gitlab.apps.cluster-ntdhs.ntdhs.sandbox1224.opentlc.com
+  token: ''
+  webhookSecret: ''
+  verify_commits: disabled
+
+
+image:
+  registry: Quay
+  organization: quayadmin
+  host: quay-ntdhs.apps.cluster-ntdhs.ntdhs.sandbox1224.opentlc.com
+  name: adregis-quarkus-app
+  tag: latest
