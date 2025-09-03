@@ -3,13 +3,13 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: adregis-quarkus-app-dev
-  namespace: janus-argocd
+  namespace: openshift-gitops
   finalizers:
     - resources-finalizer.argocd.argoproj.io
 spec:
   project: janus
   source:
-    repoURL: https://gitlab-gitlab.apps.cluster-ntdhs.ntdhs.sandbox1224.opentlc.com/development/adregis-quarkus-app-gitops.git
+    repoURL: https://github.com/adregis/adregis-quarkus-app-gitops.git
     targetRevision: HEAD
     path: ./helm/app
     helm:
